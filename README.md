@@ -28,7 +28,7 @@ Fun fact: I reverse-engineer malware for fun, break things in isolated labs, the
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white)
+![Swift](https://img.shields.io/badge/swift-FA7343?style=flat&logo=swift&logoColor=white)
 
 ---
 
